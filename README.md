@@ -70,3 +70,9 @@ but does not run them (the CI macOS runner has no GUI session), so run them loca
 ```bash
 just test   # xcodegen generate first if the project is stale
 ```
+
+## Apple signing
+
+Build and test on Grogu. Use team `UC9R3P8ZUU` for approved releases there.
+Verify bundle ownership and update continuity before exporting either distribution.
+Do not publish to the upstream update feed.
