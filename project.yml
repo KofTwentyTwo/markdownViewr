@@ -29,6 +29,9 @@ targetTemplates:
       - package: swift-markdown
         product: Markdown
     settings:
+      configs:
+        Release:
+          DEVELOPMENT_TEAM: UC9R3P8ZUU
       base:
         INFOPLIST_FILE: markdownViewr/Info.plist
         PRODUCT_BUNDLE_IDENTIFIER: com.dkelkhoff.markdownViewr
